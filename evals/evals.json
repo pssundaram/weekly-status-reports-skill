@@ -1,0 +1,33 @@
+{
+  "skill": "weekly-status-reports",
+  "test_cases": [
+    {
+      "name": "basic_weekly_report",
+      "input": "Write this week's status report for the Network Upgrade project. We finished the fiber survey and ordered equipment. Currently installing routers at 3 sites. Risk: delayed power approvals. Next week: complete 5 more sites. Action: follow up with power company by Friday.",
+      "assertions": [
+        "Report contains all required sections in order",
+        "Executive Summary synthesizes status",
+        "Action items list the power company follow-up with owner and due date",
+        "No invented accomplishments"
+      ]
+    },
+    {
+      "name": "minimal_input",
+      "input": "Generate a weekly status report for Project Alpha, week of 2026-12-15. Team completed design review.",
+      "assertions": [
+        "Uses placeholder or notes for missing details",
+        "Includes Accomplishments section with design review",
+        "Action Items section present even if empty or notes needed"
+      ]
+    },
+    {
+      "name": "with_metrics",
+      "input": "Draft weekly project update. Completed: 12 tickets. WIP: 5 tickets. Velocity 18 points. One blocker on vendor API.",
+      "assertions": [
+        "Includes Metrics section",
+        "Risks/Issues section captures the blocker",
+        "Structure follows the defined sections"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "skill": "weekly-status-reports",
+  "test_cases": [
+    {"input": "Write this week's status report for Project X", "should_trigger": true},
+    {"input": "Generate a weekly project update with action items", "should_trigger": true},
+    {"input": "Draft the team progress report for last week", "should_trigger": true},
+    {"input": "Create a monthly budget summary", "should_trigger": false},
+    {"input": "Summarize today's standup notes", "should_trigger": false}
+  ]
+}
